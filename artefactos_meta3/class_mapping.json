@@ -1,0 +1,35 @@
+{
+  "index_to_class": {
+    "0": "peixe_agulha",
+    "1": "peixe_balao_comum",
+    "2": "peixe_balao_lebre",
+    "3": "peixe_balao_pintas",
+    "4": "peixe_coelho",
+    "5": "peixe_corneta",
+    "6": "peixe_escorpiao_vermelho",
+    "7": "peixe_leao",
+    "8": "robalo"
+  },
+  "class_to_index": {
+    "peixe_agulha": 0,
+    "peixe_balao_comum": 1,
+    "peixe_balao_lebre": 2,
+    "peixe_balao_pintas": 3,
+    "peixe_coelho": 4,
+    "peixe_corneta": 5,
+    "peixe_escorpiao_vermelho": 6,
+    "peixe_leao": 7,
+    "robalo": 8
+  },
+  "class_names": [
+    "peixe_agulha",
+    "peixe_balao_comum",
+    "peixe_balao_lebre",
+    "peixe_balao_pintas",
+    "peixe_coelho",
+    "peixe_corneta",
+    "peixe_escorpiao_vermelho",
+    "peixe_leao",
+    "robalo"
+  ]
+}

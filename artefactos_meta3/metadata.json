@@ -1,0 +1,10 @@
+{
+  "backbone": "mobilenet_v2",
+  "img_height": 224,
+  "img_width": 224,
+  "num_classes": 9,
+  "train_fraction": 1.0,
+  "preprocessing_embedded_in_model": true,
+  "model_file": "modelo_invasoras_fase3.keras",
+  "class_mapping_file": "class_mapping.json"
+}
